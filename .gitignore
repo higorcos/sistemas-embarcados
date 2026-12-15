@@ -6,3 +6,8 @@ _autosave-*
 fp-info-cache
 .history/
 _restore_backup_*/
+*.crdownload
+
+# Anotações pessoais (não publicar)
+ROTEIRO.md
+ROTEIRO-VIDEO.md

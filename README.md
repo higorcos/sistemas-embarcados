@@ -8,7 +8,7 @@ Atividades da disciplina de Sistemas Embarcados (UFMA): circuitos no KiCad e có
 | Alarme com ATtiny85 em placa redonda de 64 mm | [`atividades/2-pcb-attiny85`](atividades/2-pcb-attiny85) |
 | Rover com desvio de obstáculos, L293D e HC-SR04 | [`atividades/3-rover`](atividades/3-rover) |
 
-Na raiz fica o primeiro projeto feito no KiCad (`embarcados.kicad_pro`). Cada pasta tem o código, o esquemático em PDF e, nas atividades 1 e 2, o `wokwi-diagram.json` para simular no Wokwi.
+Na raiz fica o primeiro projeto feito no KiCad (`embarcados.kicad_pro`). Cada pasta tem um README explicando o projeto, o código, o esquemático e os arquivos do KiCad.
 
 ![Placa do alarme](atividades/2-pcb-attiny85/imagens/3d-perspectiva.png)
 ![Placa do Rover](atividades/3-rover/imagens/3d-perspectiva.png)

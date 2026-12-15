@@ -1,5 +1,7 @@
 # Alarme sonoro e luminoso com ATtiny85
 
+**Vídeo:** https://drive.google.com/file/d/1CAfgurve9iPy_13X3acFx5KOuyhjRiKI/view?usp=sharing
+
 Circuito com ATtiny85 que faz um LED e um buzzer darem três bipes juntos, fazer uma pausa de 1 segundo e repetir. Um botão reinicia o microcontrolador. O projeto vai da simulação até a placa de circuito impresso.
 
 ## Circuito

@@ -1,5 +1,7 @@
 # Rover autônomo com desvio de obstáculos
 
+**Vídeo:** https://drive.google.com/file/d/1IflTCJQZjQHqprlbsVz_feJS20H8NPDA/view?usp=sharing
+
 Robô com dois motores DC controlados por um Arduino UNO. Ele anda para frente e, quando o sensor ultrassônico detecta um obstáculo a menos de 10 cm, faz uma manobra para desviar.
 
 ## Lógica

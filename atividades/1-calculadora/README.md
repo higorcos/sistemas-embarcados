@@ -1,5 +1,7 @@
 # Calculadora de soma (Arduino UNO)
 
+**Vídeo:** https://drive.google.com/file/d/1IJjmaA7Blp7oRA4VdF-MtNVjRGvcSRGy/view?usp=sharing
+
 Calculadora que soma dois números de 0 a 3. O número digitado aparece em um display de 7 segmentos e o resultado (0 a 6) aparece em binário em três LEDs.
 
 ## Como usar
